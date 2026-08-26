@@ -1,0 +1,171 @@
+/* Resetare margin si padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Stiluri globale */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 70px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #6a1b9a 0%, #4527a0 100%);
+    color: white;
+    padding: 0.8rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* Container principal */
+.password-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 100%;
+    max-width: 400px;
+    margin: 2rem auto;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.password-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.password-container h2 {
+    color: #6a1b9a;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.password-container label {
+    display: block;
+    margin: 0.8rem 0 0.3rem;
+    color: #555;
+    font-weight: 500;
+}
+
+.password-container input[type="password"] {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.password-container input[type="password"]:focus {
+    border-color: #6a1b9a;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(106, 27, 154, 0.2);
+}
+
+.password-container button {
+    background-color: #6a1b9a;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 1.5rem;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.password-container button:hover {
+    background-color: #8e24aa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.3);
+}
+
+/* Mesaje */
+.message-box {
+    padding: 1rem;
+    border-radius: 6px;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.message-box.success {
+    color: #2e7d32;
+    background-color: #e8f5e9;
+}
+
+.message-box.error {
+    color: #e53935;
+    background-color: #ffebee;
+}
+
+.message-box a {
+    color: #6a1b9a;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.message-box a:hover {
+    color: #4527a0;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        padding: 0.8rem 1rem;
+    }
+    
+    .password-container {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 60px;
+    }
+    
+    header {
+        height: 60px;
+    }
+    
+    .logo {
+        height: 30px;
+    }
+    
+    .password-container {
+        padding: 1.2rem;
+        margin: 1rem;
+    }
+}
